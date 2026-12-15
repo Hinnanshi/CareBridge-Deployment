@@ -146,3 +146,4 @@ Tests verify:
 3. **Clinical & Regulatory Approvals:** Complete India DPDP Act 2023, ABDM HIP/HIU sandbox certification, DISHA/HIPAA compliance audits, and CDSCO validation.
 4. **Real OCR & ASR Integration:** Replace `placeholder_ocr` with validated OCR + clinician verification workflows and secure Bhashini/`faster-whisper` deployment if server-side ASR is needed.
 # Minor-Project
+# Minor-Project
