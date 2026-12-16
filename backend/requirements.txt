@@ -12,3 +12,4 @@ reportlab>=4.2.5
 pytesseract>=0.3.13
 httpx>=0.28.0
 email-validator>=2.2.0
+psycopg[binary]>=3.2.3
